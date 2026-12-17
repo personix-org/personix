@@ -30,6 +30,7 @@
 
 **Čeština**
 - ↓ [Stáhnout PDF](release/Personix-Whitepaper-CZ.pdf) — ~118 KB
+- ↓ [Stáhnout EPUB](release/whitepaper-cz.epub) — ~37 KB
 - 🎧 [Audio narration (M4A)](release/Personix-Whitepaper-CZ-narration.m4a) — ~17 MB
 
 ## 🛠️ Reproducibility
